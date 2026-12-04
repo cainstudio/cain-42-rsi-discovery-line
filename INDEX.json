@@ -1,0 +1,200 @@
+[
+ {
+  "bundle": "sia9c-rotating-contrast-2026-11-30",
+  "seal": "OMEGA-000001059",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T17:31:07Z",
+  "sealed_merkle_root": "4875cd151b0362986d0fe0a26a89188d6a0dcea63dee8f28741976c10e5d841b",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "sia8f-stopped-multifactor-2026-11-30",
+  "seal": "OMEGA-000001038",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T17:12:16Z",
+  "sealed_merkle_root": "7866b9b7d09636c6079301042798738dd3726a25feeb15494ad7fa1202cdae79",
+  "root_matches": true,
+  "study_verdict": "STOPPED_MULTIFACTOR_EFFICIENCY_SUPPORTED"
+ },
+ {
+  "bundle": "sia8c-sparse-contrast-2026-11-30",
+  "seal": "OMEGA-000001037",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T17:08:17Z",
+  "sealed_merkle_root": "fd36fcb89785002835a250fe9a809206102c28e0fcbbccb52b15b664cbf0e31b",
+  "root_matches": true,
+  "study_verdict": "SPARSE_CONTRAST_BOUNDARY_MAPPED"
+ },
+ {
+  "bundle": "sia7f-multifactor-2026-11-30",
+  "seal": "OMEGA-000001030",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T16:09:53Z",
+  "sealed_merkle_root": "2c23b82a3262456be546bb765f194da4c84f31b948d1459e01c987abdc0dfca9",
+  "root_matches": true,
+  "study_verdict": "MULTIFACTOR_METHOD_SUPPORTED"
+ },
+ {
+  "bundle": "sia7c-contrast-shock-2026-11-30",
+  "seal": "OMEGA-000001032",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T16:11:44Z",
+  "sealed_merkle_root": "79e61c89ca56d1d7ba1c9cc3dfef1c8f181b76232463b09cedfe4ff7c56a179e",
+  "root_matches": true,
+  "study_verdict": "MULTIFACTOR_SHOCK_MODEL_SUPPORTED"
+ },
+ {
+  "bundle": "sia7-covariate-meta-2026-11-30",
+  "seal": "OMEGA-000001028",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T15:54:36Z",
+  "sealed_merkle_root": "c60d2a82a6c3ba6ba2c3836b315de47a8f1c1a2e902ffabeb78c8ee35bfcb9b3",
+  "root_matches": true,
+  "study_verdict": "COVARIATE_ADJUSTED_META_DISCOVERY_SUPPORTED"
+ },
+ {
+  "bundle": "sia6-heterogeneous-loading-2026-11-30",
+  "seal": "OMEGA-000001026",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T15:04:57Z",
+  "sealed_merkle_root": "f6c37a30aa34c2a06835c54c0f24cc07516b3cb77bf6c2b4d33661964113fabd",
+  "root_matches": true,
+  "study_verdict": "HETEROGENEITY_ROBUST_METHOD_SUPPORTED"
+ },
+ {
+  "bundle": "sia5-adaptive-discovery-2026-11-30",
+  "seal": "OMEGA-000001025",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T14:52:24Z",
+  "sealed_merkle_root": "6336b51e4d42fdc3ef5b63e2a9bf86b3d5eb0eb0acfefdcef237e9af55e80ed2",
+  "root_matches": true,
+  "study_verdict": "ADAPTIVE_DISCOVERY_METHOD_SUPPORTED"
+ },
+ {
+  "bundle": "sia4-regime-transfer-2026-11-30",
+  "seal": "OMEGA-000001016",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T11:46:48Z",
+  "sealed_merkle_root": "5255fe83a603625cd5ebbc1a073bafa23ad15de1e1bd766e2d46ca7050a4bd43",
+  "root_matches": true,
+  "study_verdict": "REGIME_TRANSFER_PARTIAL"
+ },
+ {
+  "bundle": "sia3-discovery-cost-2026-11-30",
+  "seal": "OMEGA-000001009",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T10:34:14Z",
+  "sealed_merkle_root": "1ed62669954b659a75d08586ab8f159f85e31a7432895792824d1a8ae78f78f1",
+  "root_matches": true,
+  "study_verdict": "DISCOVERY_COST_CURVE_MEASURED"
+ },
+ {
+  "bundle": "sia21a-alias-gate-2026-11-30",
+  "seal": "OMEGA-000001312",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T23:03:27Z",
+  "sealed_merkle_root": "7f5a63a0950be6be7664cc42b777fee77d0b51410bc777d0a144f32b42edca3b",
+  "root_matches": true,
+  "study_verdict": "ALIAS_RESOLUTION_GATE_SUPPORTED"
+ },
+ {
+  "bundle": "sia20m-guard-audit-2026-11-30",
+  "seal": "OMEGA-000001261",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T21:04:28Z",
+  "sealed_merkle_root": "051bf02989e9ecd33d2df112bdb1d61953bd80fdd1f012ae66b9ee7258bdf70c",
+  "root_matches": true,
+  "study_verdict": "GUARD_MUTATION_AUDITED_GAP_FIXED"
+ },
+ {
+  "bundle": "sia2-sparse-discovery-2026-11-30",
+  "seal": "OMEGA-000001004",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T10:09:16Z",
+  "sealed_merkle_root": "9e90ed609990d052eddf7146506a1646f8e059757e69b67dc17e7745dd2cfeec",
+  "root_matches": true,
+  "study_verdict": "SPARSE_DISCOVERY_FRONTIER_SUPPORTED"
+ },
+ {
+  "bundle": "sia19v-mutation-audit-2026-11-30",
+  "seal": "OMEGA-000001255",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T20:13:49Z",
+  "sealed_merkle_root": "8b0c6e1c95662a3be595f9dd8d8f011417a098df9471af23d06dabb258c3b1c9",
+  "root_matches": true,
+  "study_verdict": "STATISTICAL_CORE_UNDER_TESTED_REPAIR_PROVEN"
+ },
+ {
+  "bundle": "sia18c-cost-aware-streaming-2026-11-30",
+  "seal": "OMEGA-000001250",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T19:24:11Z",
+  "sealed_merkle_root": "96e0179058cc8fdec79967beb8870edf793d3de40e247caccd93048f44fbef33",
+  "root_matches": true,
+  "study_verdict": "STREAMING_PRECISION_ROBUST"
+ },
+ {
+  "bundle": "sia17s-streaming-discovery-2026-11-30",
+  "seal": "OMEGA-000001249",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T19:18:31Z",
+  "sealed_merkle_root": "3d79d22bc4fa60311c0555c587ad6e8e1e1e770219c9c8ab1b122f9ff81ddf7c",
+  "root_matches": true,
+  "study_verdict": "STREAMING_CONCENTRATION_SUPPORTED"
+ },
+ {
+  "bundle": "sia13r-cv-shrinkage-2026-11-30",
+  "seal": "OMEGA-000001248",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T19:09:11Z",
+  "sealed_merkle_root": "5eee37c1407a4c43c901ad7c7fa7adb0526796605fd322e8cd3141f7d33a8dba",
+  "root_matches": true,
+  "study_verdict": "CV_SHRINKAGE_SAFETY_FIX_SUPPORTED"
+ },
+ {
+  "bundle": "sia12m-pilot-audit-2026-11-30",
+  "seal": "OMEGA-000001183",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T18:40:13Z",
+  "sealed_merkle_root": "4fb06aef5e902499fb8888e1f672de68c26bcb8a24999bc7bd55719c0e251b17",
+  "root_matches": true,
+  "study_verdict": "PILOT_OPTIMISM_MEASURED"
+ },
+ {
+  "bundle": "sia11r-real-cladder-2026-11-30",
+  "seal": "OMEGA-000001077",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T18:28:43Z",
+  "sealed_merkle_root": "aa7b28db988fb6a34aaefe035ecb62bcd30c09323abc8176f31fc275ed167b52",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "sia10c-segmented-factor-2026-11-30",
+  "seal": "OMEGA-000001070",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T18:10:24Z",
+  "sealed_merkle_root": "47670f221594707e2a00a5e34adb0f15840af1ae2703f489a030e90129e8ede2",
+  "root_matches": true,
+  "study_verdict": "SHARED_TIME_CHANGE_ABSORBED_BY_MORE_FACTORS"
+ },
+ {
+  "bundle": "sia-cr-certify-retire-2026-11-30",
+  "seal": "OMEGA-000001251",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T19:33:30Z",
+  "sealed_merkle_root": "f6c90140ced4f10b3c199f02cb175998a6d31135fad6f76f2038865ccb422efa",
+  "root_matches": true,
+  "study_verdict": "CERTIFY_AND_RETIRE_SUPPORTED"
+ },
+ {
+  "bundle": "sia-1-adaptive-allocation-2026-11-30",
+  "seal": "OMEGA-000001001",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-30T09:01:15Z",
+  "sealed_merkle_root": "4d12205f4177eba19ac9b7d9828ed97dc812f5076db88c24c3298e5964155eba",
+  "root_matches": true,
+  "study_verdict": "ADAPTIVE_ALLOCATION_SHIFTS_THE_FRONTIER"
+ }
+]
